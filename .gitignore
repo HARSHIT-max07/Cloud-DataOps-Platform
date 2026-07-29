@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# FastAPI uploads
+backend/uploads/*
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Environment variables
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
